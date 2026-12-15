@@ -27,12 +27,14 @@ h1, h2, h3 {
   position:sticky;
   background:#faf5ea;
   border-bottom:1px solid rgba(20, 35, 60, 0.15);
+  
 }
 .header-inside {
   display:flex;
   align-items:center;
-  justify-content:space-between;
+  justify-content:space-around;
   padding-block:0.75rem;
+  gap:25em;
 }
 
 .logo {
@@ -103,14 +105,22 @@ h1, h2, h3 {
   background:#14233c;
   color:#faf5ea;}
 
+.about-brandora-section,
+.for-whom-section,
 
+
+.join-section {
+    padding: 80px 0;
+    border-bottom: 1px solid #d8d1c4;
+}
 
 /*hero*/
 
 .hero{
   padding-top: 50px;
   padding-left: 50px;
-  margin-bottom: 50px;
+  
+  
 
 }
 
@@ -135,5 +145,204 @@ h1, h2, h3 {
 .hero-text{
   font-size:22px;
   max-width: 56ch;
+}
+
+/*what is brandora*/
+
+.about-brandora-section {
+    background-color: white;
+}
+
+.twocols {
+    width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 48px;
+    align-items: center;
+}
+.twocols h2{
+  padding-bottom: 5px;
+  font-size: 30px;
+
+}
+
+.preview {
+    background-color: #faf5ea;
+    border: 1px solid #d8d1c4;
+    border-radius: 10px;
+    padding: 24px;
+    
+
+}
+
+.preview-title {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.browser {
+    background-color: white;
+    border: 1px solid #d8d1c4;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.browser-bar {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background-color: #14233c;
+    padding: 10px 14px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #faf5ea;
+    opacity: 0.5;
+}
+
+.url {
+    margin-left: 8px;
+    background-color: #2b3a55;
+    color: #faf5ea;
+    font-size: 14px;
+    padding: 2px 12px;
+    border-radius: 4px;
+}
+
+.browser-body {
+    padding: 20px;
+    border-top: 4px solid #d96b52;
+}
+
+.browser-body p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.note {
+    margin: 12px 0 0;
+    font-size: 14px;
+    font-style: italic;
+    color: #2b3a55;
+}
+
+/*for whom*/
+
+.for-whom-section {
+    background-color: #f1e9d8;
+    padding-left: 50px;
+    padding-top: 30px;
+    padding-right: 50px;
+    padding-bottom: 50px;
+}
+.content-container h2{
+  font-size:30px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 32px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #d8d1c4;
+    border-top: 4px solid #d96b52;
+    border-radius: 8px;
+    padding: 32px;
+}
+.points{
+  list-style-type:none;
+}
+.points li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 8px;
+}
+
+.points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #d96b52;
+}
+
+/*how we stand apart*/
+
+.stand-apart-section {
+    background-color: #052358e9;
+    color: #faf5ea;
+    padding:15px 30px;
+    
+}
+
+.aline {
+
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 32px;
+}
+
+.point-list {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    list-style-type:none;
+}
+
+.point-list li {
+
+    border: 1px solid rgba(250, 245, 234, 0.25);
+    border-left: 4px solid #d96b52;
+    border-radius: 6px;
+
+    padding: 20px 24px;
+}
+
+.point-list strong {
+
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 19px;
+
+
+    margin-bottom: 4px;
+}
+
+.closing {
+
+    margin: 40px 0 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+
+    font-size: 21px;
+    max-width: 650px;
+}
+.about-us-section {
+    background-color: white;
+    padding:25px 35px;
+}
+.narrow-container h2{
+  font-size: 35px;
+
+}
+
+.vision{
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 21px;
+    color: #b9533c;
 }
 
