@@ -2,74 +2,59 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BRANDORA</title>
-  
- 
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!--header-->
-  <header class="header">
-    <div class="header-inside">
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- Logo placeholder: put your real logo in the same folder and name it logo.png -->
       
+        <img src="logo.png" alt="BRANDORA" class="logo">
       
-      <img src="logo.png" alt="BRANDORA" class="logo">
-      
-      <nav>
+      <nav aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="#">About BRANDORA</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Join Us</a></li>
-          <li><a href="#">Contact Us</a></li>
+          <li><a href="#about-brandora">About BRANDORA</a></li>
+          <li><a href="#about-us">About Us</a></li>
+          <li><a href="#join">Join Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!--hero-sec-->
-  <section class="hero">
-      
-      <div class="container">
+  <main id="top">
 
+    <!--hero-->
+    <section class="hero">
+      <div class="content-container">
         <h1>BRANDORA</h1>
-        
         <p class="tagline">Where Brands Meet Real People</p>
         <p class="hero-text">Not just another promotional platform. A space where brands share their stories, people share their experiences, and genuine connections build lasting trust.</p>
-
         <div class="btns">
-          <a href="" class="btn1">Join Us</a>
-          <a href="" class="btn2">Contact Us</a>
+          <a href="#join" class="btn1">Join Us</a>
+          <a href="#contact" class="btn2">Contact Us</a>
         </div>
-
       </div>
-
     </section>
 
-
-    <!--what is brandora-->
-
+    <!--brandora-->
     <section class="about-brandora-section" id="about-brandora">
-
-      <div class="twocols">
-
+      <div class="two-column-container">
         <div>
           <h2>What is BRANDORA?</h2>
           <p>BRANDORA is a platform that connects brands with real people through dedicated promotional spaces. Every brand gets an opportunity to showcase its products, share updates, announce promotions, and tell its story. People can explore different brands, discover products, and share their genuine experiences through reviews and feedback. Instead of scattered promotions, BRANDORA brings brand information and customer opinions together in one place. Our goal is to make brand discovery more transparent and meaningful. Because real experiences create real connections.</p>
         </div>
 
-        
-        <aside class="preview" >
+        <aside class="preview" aria-label="Illustrative example of a brand space">
           <p class="preview-title">Explore brands on BRANDORA</p>
-
           <div class="browser">
-
             <div class="browser-bar">
               <span class="dot"></span><span class="dot"></span><span class="dot"></span>
               <span class="url">nike.brandora.com</span>
             </div>
-
             <div class="browser-body">
               <p>A dedicated space where Nike could showcase its products, announce offers, share updates, and receive customer reviews and experiences.</p>
             </div>
@@ -77,20 +62,16 @@
           <p class="note">Illustrative example</p>
         </aside>
       </div>
-    </section>    
+    </section>
 
     <!--for whom-->
     <section class="for-whom-section" id="for-whom">
-
       <div class="content-container">
-
         <h2>For Whom?</h2>
-
         <div class="card-grid">
-          
           <article class="card">
             <h3>For Brands</h3>
-            <ul class="points">
+            <ul class="check-list">
               <li>Promote products and services.</li>
               <li>Get a dedicated brand space.</li>
               <li>Announce offers and promotions.</li>
@@ -98,11 +79,9 @@
               <li>Understand customer opinions.</li>
             </ul>
           </article>
-          
-
           <article class="card">
             <h3>For People</h3>
-            <ul class="points">
+            <ul class="check-list">
               <li>Discover new brands and products.</li>
               <li>Read customer experiences.</li>
               <li>Share genuine feedback and reviews.</li>
@@ -110,20 +89,15 @@
               <li>Make more informed purchasing decisions.</li>
             </ul>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!--stand apart-->
+    <!--how we stand apart-->
     <section class="stand-apart-section" id="stand-apart">
-
       <div class="content-container">
-
         <h2>More Than Just Another Promotional Platform</h2>
-
-        <p class="aline">Instagram Reels, YouTube, Facebook and similar platforms are built for scrolling. BRANDORA is built for discovery and trust.</p>
-
+        <p class="lead">Instagram Reels, YouTube, Facebook and similar platforms are built for scrolling. BRANDORA is built for discovery and trust.</p>
         <ul class="point-list">
           <li><strong>Beyond scrolling</strong> Instead of promotions disappearing among endless feeds, BRANDORA provides dedicated spaces for individual brands.</li>
           <li><strong>Experiences over advertisements</strong> People can explore customer feedback and experiences alongside promotional content.</li>
@@ -131,22 +105,84 @@
           <li><strong>A two-way connection</strong> Brands can showcase their offerings while people can openly share their opinions.</li>
           <li><strong>Trust through transparency</strong> We aim to create an environment where genuine customer experiences help people make better decisions.</li>
         </ul>
-
         <p class="closing">BRANDORA isn't just about promoting products. It's about building connections between brands and the people who experience them.</p>
       </div>
     </section>
-  
+
     <!--about us-->
     <section class="about-us-section" id="about-us">
-
       <div class="narrow-container">
         <h2>About Us</h2>
-
         <p><strong>Hi, I'm Madhulika, the creator of BRANDORA.</strong></p>
         <p>I started BRANDORA with a simple goal: to create a promotional platform where people can discover brands and find genuine customer experiences before making decisions.</p>
         <p>I believe that a brand's image should not depend only on advertisements, but also on the experiences and opinions of its customers.</p>
         <p>Through BRANDORA, I aim to provide brands with an opportunity to grow their visibility while giving people a space to express their honest opinions.</p>
         <p class="vision">My vision is to build a platform where promotion meets authenticity.</p>
-        
       </div>
     </section>
+
+    <!--join us-->
+    <section class="join-section" id="join">
+      <div class="narrow-container">
+        <h2>Be a Part of BRANDORA</h2>
+        <p>Whether you're a brand looking to reach more people or someone who loves discovering products and sharing experiences, there's a place for you here.</p>
+        <p><strong>For Brands:</strong> Showcase your products, promote your business, and connect with potential customers.</p>
+        <p><strong>For People:</strong> Discover brands, explore products, and let your experiences help others.</p>
+        <p>Let's build a community where brands grow through genuine connections.</p>
+        <!-- For now both buttons go to the Contact Us section -->
+        <div class="button-row">
+          <a href="#contact" class="primary-button">Join as a Brand</a>
+          <a href="#contact" class="outline-button">Join as a User</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!--contact-->
+  <footer class="site-footer">
+    <section class="contact" id="contact">
+      <div class="content-container">
+        <h2>Contact Us</h2>
+        <!-- Placeholder details: replace with your real ones later -->
+        <div class="contact-grid">
+          <div class="contact-item">
+            <h3>Email</h3>
+            <p>hello@brandora.example</p>
+          </div>
+          <div class="contact-item">
+            <h3>Phone</h3>
+            <p>+91 98765 43210</p>
+          </div>
+          <div class="contact-item">
+            <h3>Location</h3>
+            <p>Andhra Pradesh, India</p>
+          </div>
+          
+          <div class="contact-item">
+            <h3>Email</h3>
+            <p>hello@brandora.example</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">BRANDORA</p>
+        <p>Where Brands Meet Real People</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="#about-brandora">About BRANDORA</a></li>
+          <li><a href="#about-us">About Us</a></li>
+          <li><a href="#join">Join Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">Copyright &copy; 2026 BRANDORA. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
